@@ -1,31 +1,7 @@
 {
-  "generatedAt": "2026-12-17T22:06:37.753Z",
+  "generatedAt": "2026-12-18T01:17:10.640Z",
   "kbBaseUrl": "https://takeoff.groundworkai.io/kb/",
   "topics": [
-    {
-      "id": "start",
-      "keywords": []
-    },
-    {
-      "id": "takeoff",
-      "keywords": []
-    },
-    {
-      "id": "markup",
-      "keywords": []
-    },
-    {
-      "id": "pdf",
-      "keywords": []
-    },
-    {
-      "id": "navigate",
-      "keywords": []
-    },
-    {
-      "id": "help",
-      "keywords": []
-    },
     {
       "id": "getting-started",
       "category": "start",
