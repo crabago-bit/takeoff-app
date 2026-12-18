@@ -1,0 +1,534 @@
+{
+  "generatedAt": "2026-12-17T22:06:37.753Z",
+  "kbBaseUrl": "https://takeoff.groundworkai.io/kb/",
+  "topics": [
+    {
+      "id": "start",
+      "keywords": []
+    },
+    {
+      "id": "takeoff",
+      "keywords": []
+    },
+    {
+      "id": "markup",
+      "keywords": []
+    },
+    {
+      "id": "pdf",
+      "keywords": []
+    },
+    {
+      "id": "navigate",
+      "keywords": []
+    },
+    {
+      "id": "help",
+      "keywords": []
+    },
+    {
+      "id": "getting-started",
+      "category": "start",
+      "title": "Getting started",
+      "summary": "Pick a project, open a plan set, and move between pages.",
+      "keywords": [
+        "open",
+        "pdf",
+        "dwg",
+        "import",
+        "upload",
+        "project",
+        "new",
+        "first",
+        "pages",
+        "thumbnails"
+      ],
+      "kbPath": "getting-started.html",
+      "kbUrl": "https://takeoff.groundworkai.io/kb/getting-started.html"
+    },
+    {
+      "id": "ribbon-map",
+      "category": "start",
+      "title": "Where everything lives",
+      "summary": "A map of the five ribbon tabs, the panels, and the status bar.",
+      "keywords": [
+        "ribbon",
+        "toolbar",
+        "menu",
+        "tabs",
+        "find",
+        "where",
+        "lost",
+        "layout",
+        "buttons"
+      ],
+      "kbPath": "where-to-find-tools.html",
+      "kbUrl": "https://takeoff.groundworkai.io/kb/where-to-find-tools.html"
+    },
+    {
+      "id": "scale-calibrate",
+      "category": "start",
+      "title": "Set drawing scale",
+      "summary": "Pick the printed scale or calibrate from a known dimension — per page.",
+      "keywords": [
+        "scale",
+        "calibrate",
+        "calibration",
+        "not set",
+        "wrong size",
+        "units",
+        "feet",
+        "1/4",
+        "k"
+      ],
+      "kbPath": "setting-the-scale.html",
+      "kbUrl": "https://takeoff.groundworkai.io/kb/setting-the-scale.html"
+    },
+    {
+      "id": "takeoff-linear",
+      "category": "takeoff",
+      "title": "Linear & perimeter takeoff",
+      "summary": "Measure walls, pipe, conduit, and edges as lengths.",
+      "keywords": [
+        "length",
+        "lf",
+        "linear feet",
+        "wall",
+        "pipe",
+        "conduit",
+        "segment",
+        "perimeter",
+        "run",
+        "l",
+        "p"
+      ],
+      "kbPath": "measurement-tools.html",
+      "kbUrl": "https://takeoff.groundworkai.io/kb/measurement-tools.html"
+    },
+    {
+      "id": "takeoff-area-count",
+      "category": "takeoff",
+      "title": "Area, volume & count takeoff",
+      "summary": "Rooms, slabs, footings, fixtures, and symbols.",
+      "keywords": [
+        "area",
+        "sf",
+        "square feet",
+        "polygon",
+        "rectangle",
+        "room",
+        "floor",
+        "volume",
+        "cy",
+        "slab",
+        "count",
+        "ea",
+        "a",
+        "v",
+        "c"
+      ],
+      "kbPath": "measurement-tools.html",
+      "kbUrl": "https://takeoff.groundworkai.io/kb/measurement-tools.html"
+    },
+    {
+      "id": "ai-takeoff",
+      "category": "takeoff",
+      "title": "AI & automatic counts",
+      "summary": "AI Detect, Sweep, Trace Runs, Find Rooms, and Verify Hatch.",
+      "keywords": [
+        "ai",
+        "detect",
+        "automatic",
+        "auto count",
+        "symbol",
+        "sweep",
+        "gemini",
+        "find rooms",
+        "trace",
+        "hatch"
+      ],
+      "kbPath": "counts-and-ai.html",
+      "kbUrl": "https://takeoff.groundworkai.io/kb/counts-and-ai.html"
+    },
+    {
+      "id": "assemblies",
+      "category": "takeoff",
+      "title": "Price as you draw (assemblies)",
+      "summary": "Arm an assembly so every measurement carries materials and labor.",
+      "keywords": [
+        "assembly",
+        "materials",
+        "library",
+        "cost",
+        "price",
+        "labor",
+        "arm",
+        "catalog"
+      ],
+      "kbPath": "assemblies-and-library.html",
+      "kbUrl": "https://takeoff.groundworkai.io/kb/assemblies-and-library.html"
+    },
+    {
+      "id": "editing-takeoffs",
+      "category": "takeoff",
+      "title": "Select & edit measurements",
+      "summary": "Select, marquee, move, reshape, lock, and undo.",
+      "keywords": [
+        "select",
+        "edit",
+        "move",
+        "delete",
+        "undo",
+        "marquee",
+        "vertex",
+        "point",
+        "lock",
+        "group",
+        "properties",
+        "right click"
+      ],
+      "kbPath": "editing-measurements.html",
+      "kbUrl": "https://takeoff.groundworkai.io/kb/editing-measurements.html"
+    },
+    {
+      "id": "estimate-export",
+      "category": "takeoff",
+      "title": "Estimate & export",
+      "summary": "Estimate grid, CSV/Excel, batch export, and Send Data.",
+      "keywords": [
+        "estimate",
+        "grid",
+        "export",
+        "excel",
+        "xlsx",
+        "csv",
+        "spreadsheet",
+        "markup %",
+        "send data",
+        "batch"
+      ],
+      "kbPath": "estimate-grid-and-exports.html",
+      "kbUrl": "https://takeoff.groundworkai.io/kb/estimate-grid-and-exports.html"
+    },
+    {
+      "id": "markup-basics",
+      "category": "markup",
+      "title": "PDF markup basics",
+      "summary": "Lines, rectangles, clouds, arrows, pens, and highlights.",
+      "keywords": [
+        "markup",
+        "annotate",
+        "annotation",
+        "redline",
+        "draw",
+        "shape",
+        "arrow",
+        "line",
+        "rectangle",
+        "ellipse",
+        "pen",
+        "freehand",
+        "highlight",
+        "color",
+        "stroke",
+        "fill"
+      ],
+      "kbPath": "pdf-markup-annotation.html",
+      "kbUrl": "https://takeoff.groundworkai.io/kb/pdf-markup-annotation.html"
+    },
+    {
+      "id": "markup-callout-text",
+      "category": "markup",
+      "title": "Text boxes, notes & callouts",
+      "summary": "Typed notes, leader callouts, and editing text later.",
+      "keywords": [
+        "text",
+        "note",
+        "callout",
+        "leader",
+        "comment",
+        "sticky",
+        "label",
+        "type",
+        "font"
+      ],
+      "kbPath": "pdf-markup-annotation.html",
+      "kbUrl": "https://takeoff.groundworkai.io/kb/pdf-markup-annotation.html"
+    },
+    {
+      "id": "markup-revisions",
+      "category": "markup",
+      "title": "Clouds, symbols & revisions",
+      "summary": "Revision clouds, deltas, AEC symbols, and the Revision Log.",
+      "keywords": [
+        "cloud",
+        "revision",
+        "delta",
+        "asi",
+        "rfi",
+        "symbol",
+        "detail bubble",
+        "section marker",
+        "north arrow",
+        "keynote",
+        "revision log",
+        "legend"
+      ],
+      "kbPath": "revisions-log.html",
+      "kbUrl": "https://takeoff.groundworkai.io/kb/revisions-log.html"
+    },
+    {
+      "id": "markup-stamps",
+      "category": "markup",
+      "title": "Stamps, signatures & images",
+      "summary": "Approval stamps, sign-offs, and inserted pictures.",
+      "keywords": [
+        "stamp",
+        "approved",
+        "signature",
+        "sign",
+        "image",
+        "picture",
+        "logo",
+        "photo"
+      ],
+      "kbPath": "pdf-markup-annotation.html",
+      "kbUrl": "https://takeoff.groundworkai.io/kb/pdf-markup-annotation.html"
+    },
+    {
+      "id": "markups-list",
+      "category": "markup",
+      "title": "Markups list, layers & Tool Chest",
+      "summary": "Find every annotation, control visibility, and reuse tools.",
+      "keywords": [
+        "markups list",
+        "list",
+        "filter",
+        "layers",
+        "hide",
+        "visibility",
+        "tool chest",
+        "favorites",
+        "hotkey",
+        "reuse",
+        "jump"
+      ],
+      "kbPath": "markups-list-grid.html",
+      "kbUrl": "https://takeoff.groundworkai.io/kb/markups-list-grid.html"
+    },
+    {
+      "id": "pdf-page-tools",
+      "category": "pdf",
+      "title": "Edit PDF pages & text",
+      "summary": "Organize, combine, add/edit text, OCR, headers, watermarks, Bates.",
+      "keywords": [
+        "rotate",
+        "delete page",
+        "insert page",
+        "extract",
+        "reorder",
+        "combine",
+        "merge",
+        "ocr",
+        "scan",
+        "edit text",
+        "add text",
+        "watermark",
+        "header",
+        "footer",
+        "bates"
+      ],
+      "kbPath": "pdf-markup-annotation.html",
+      "kbUrl": "https://takeoff.groundworkai.io/kb/pdf-markup-annotation.html"
+    },
+    {
+      "id": "redaction",
+      "category": "pdf",
+      "title": "Redact content",
+      "summary": "Mark areas, then permanently remove them into a new file.",
+      "keywords": [
+        "redact",
+        "redaction",
+        "black out",
+        "hide",
+        "remove",
+        "sensitive",
+        "privacy"
+      ]
+    },
+    {
+      "id": "export-markups",
+      "category": "pdf",
+      "title": "Export, flatten & print",
+      "summary": "Share the PDF with or without your markups.",
+      "keywords": [
+        "export pdf",
+        "flatten",
+        "share",
+        "send",
+        "print",
+        "save as",
+        "save"
+      ]
+    },
+    {
+      "id": "compare-overlay",
+      "category": "pdf",
+      "title": "Compare revisions",
+      "summary": "Overlay two sheets to see what moved.",
+      "keywords": [
+        "compare",
+        "overlay",
+        "diff",
+        "difference",
+        "revision",
+        "rev",
+        "changes",
+        "what changed"
+      ],
+      "kbPath": "plan-compare.html",
+      "kbUrl": "https://takeoff.groundworkai.io/kb/plan-compare.html"
+    },
+    {
+      "id": "sheet-links",
+      "category": "navigate",
+      "title": "Sheet links, search & bookmarks",
+      "summary": "Jump between details using the sheet's own references.",
+      "keywords": [
+        "sheet links",
+        "hyperlink",
+        "callout link",
+        "detail",
+        "jump",
+        "search",
+        "find text",
+        "ctrl+f",
+        "bookmark"
+      ]
+    },
+    {
+      "id": "workspace-panels",
+      "category": "navigate",
+      "title": "Workspaces & panels",
+      "summary": "Switch Takeoff / Markup / Estimate layouts and show hidden panels.",
+      "keywords": [
+        "panel",
+        "missing",
+        "hidden",
+        "dock",
+        "workspace",
+        "profile",
+        "layout",
+        "reset",
+        "field mode",
+        "ipad",
+        "tablet",
+        "touch"
+      ],
+      "kbPath": "workspace-tour.html",
+      "kbUrl": "https://takeoff.groundworkai.io/kb/workspace-tour.html"
+    },
+    {
+      "id": "assistant",
+      "category": "help",
+      "title": "Help Guide & AI Assistant",
+      "summary": "Ask how to do something — the assistant can arm tools and open panels.",
+      "keywords": [
+        "assistant",
+        "chat",
+        "ai",
+        "help",
+        "guide",
+        "how do i",
+        "tutorial",
+        "training"
+      ],
+      "kbPath": "in-app-help-and-assistant.html",
+      "kbUrl": "https://takeoff.groundworkai.io/kb/in-app-help-and-assistant.html"
+    },
+    {
+      "id": "support-ticket",
+      "category": "help",
+      "title": "Get human support",
+      "summary": "Report a bug or ask a question — a person replies.",
+      "keywords": [
+        "support",
+        "bug",
+        "problem",
+        "broken",
+        "crash",
+        "contact",
+        "ticket",
+        "email",
+        "human",
+        "feature request"
+      ],
+      "kbPath": "getting-help.html",
+      "kbUrl": "https://takeoff.groundworkai.io/kb/getting-help.html"
+    }
+  ],
+  "byKbPath": {
+    "getting-started.html": [
+      "getting-started"
+    ],
+    "where-to-find-tools.html": [
+      "ribbon-map",
+      "workspace-panels"
+    ],
+    "setting-the-scale.html": [
+      "scale-calibrate"
+    ],
+    "measurement-tools.html": [
+      "takeoff-linear",
+      "takeoff-area-count"
+    ],
+    "counts-and-ai.html": [
+      "ai-takeoff"
+    ],
+    "assemblies-and-library.html": [
+      "assemblies"
+    ],
+    "editing-measurements.html": [
+      "editing-takeoffs"
+    ],
+    "estimate-grid-and-exports.html": [
+      "estimate-export"
+    ],
+    "pdf-markup-annotation.html": [
+      "markup-basics",
+      "markup-callout-text",
+      "markup-stamps",
+      "pdf-page-tools",
+      "markup-revisions",
+      "markups-list",
+      "toolchest"
+    ],
+    "revisions-log.html": [
+      "markup-revisions"
+    ],
+    "markups-list-grid.html": [
+      "markups-list"
+    ],
+    "plan-compare.html": [
+      "compare-overlay"
+    ],
+    "workspace-tour.html": [
+      "workspace-panels"
+    ],
+    "in-app-help-and-assistant.html": [
+      "assistant",
+      "support-ticket"
+    ],
+    "getting-help.html": [
+      "support-ticket"
+    ],
+    "takeoff-step-by-step.html": [
+      "getting-started",
+      "scale-calibrate",
+      "takeoff-linear",
+      "takeoff-area-count",
+      "assemblies",
+      "estimate-export"
+    ]
+  }
+}
