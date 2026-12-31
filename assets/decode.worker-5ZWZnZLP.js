@@ -1,0 +1,1 @@
+(function(){"use strict";self.onmessage=async({data:s})=>{try{const e=await import(s.url);await e.default(),self.postMessage({Ok:JSON.parse(e.decode_dwg(new Uint8Array(s.bytes)))})}catch(e){self.postMessage({Err:e instanceof Error?e.message:String(e)})}}})();
